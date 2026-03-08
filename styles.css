@@ -1,0 +1,375 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: auto 40px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.max-width {
+  max-width: 975px;
+  margin: 0 auto;
+}
+
+/* Navbar */
+
+nav {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-image img {
+  width: 115px;
+  height: auto;
+}
+
+.nav-logo-image img {
+  width: 35px;
+  height: auto;
+}
+
+/* Hero Section */
+
+header {
+  min-height: 350px;
+  background: #feeae9;
+  border-radius: 16px;
+  margin-top: 50px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 50px;
+}
+
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+header h1 {
+  font-size: 40px;
+}
+
+header p {
+  color: #4e4e4e;
+  font-size: 12px;
+  max-width: 380px;
+}
+
+.price {
+  font-size: 25px;
+  color: #ff2178;
+}
+
+.hero-image img {
+  width: 290px;
+  height: auto;
+}
+
+/* Button */
+
+.pink-btn {
+  width: 120px;
+  background-color: #ff2178;
+  border: 2px solid #ff2178;
+  color: white;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.pink-btn:hover {
+  background-color: #feeae9;
+  color: #ff2178;
+  border: 2px solid #ff2178;
+}
+
+/* Categories */
+
+.categories-container {
+  margin-top: 42px;
+}
+
+.title {
+  font-size: 24px;
+}
+
+.categories {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.categories .watch,
+.categories .bag,
+.categories .shoe {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 300px;
+  padding: 10px 25px;
+  font-size: 25px;
+  font-weight: 600;
+  color: white;
+  border-radius: 10px;
+}
+
+.products .card img {
+  width: 250px;
+  height: auto;
+}
+.watch {
+  background-color: #ff9c35;
+}
+
+.bag {
+  background-color: #ff136f;
+}
+
+.shoe {
+  background-color: #3f07f8;
+}
+
+/* Shoes */
+
+.shoes {
+  margin-top: 60px;
+}
+
+.products {
+  margin-top: 20px;
+  display: flex;
+  justify-content:space-between;
+}
+
+.card {
+  max-width: 300px;
+  border-radius: 18px;
+  border: 2px solid gray;
+  text-align: center;
+  padding: 20px;
+}
+
+.card * {
+  margin-top: 10px;
+}
+
+.products p {
+  color: #4e4e4e;
+}
+
+.products button {
+  background-color: black;
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Backpack */
+
+.backpack {
+  margin-top: 80px;
+}
+
+/* Subscribe */
+
+.subscribe {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  margin-top: 80px;
+  margin-bottom: 80px;
+
+  height: 300px;
+  background-color: #feeae9;
+}
+
+.subscribe p {
+  color: #929292;
+  font-size: 12px;
+}
+
+.subscribe input {
+  background: white;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 12px;
+  width: 380px;
+}
+/* Responsive Fix for 320px to Desktop */
+
+/* Tablet */
+@media screen and (max-width: 992px) {
+
+  header {
+    flex-direction: row;
+    gap: 20px;
+    padding: 30px;
+  }
+
+  .hero-image img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .categories {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .categories .watch,
+  .categories .bag,
+  .categories .shoe {
+    width: 30%;
+  }
+
+  .products {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .products .card {
+    max-width: 45%;
+  }
+}
+
+/* Mobile */
+@media screen and (max-width: 640px) {
+
+  header {
+    flex-direction: column;
+    padding: 20px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-section h1 {
+    font-size: 26px;
+  }
+
+  .hero-image img {
+    width: 250px;
+    margin: 0 auto;
+  }
+
+  .categories {
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+  }
+
+  .categories .watch,
+  .categories .bag,
+  .categories .shoe {
+    flex-direction: column;
+    width: 90%;
+    font-size: 18px;
+    padding: 12px;
+  }
+
+  .title {
+    text-align: center;
+  }
+
+  .products {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .products .card {
+    max-width: 90%;
+    margin-bottom: 20px;
+  }
+
+  .products .card img {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    margin: 0 auto;
+  }
+
+  .products .card h2 {
+    font-size: 18px;
+  }
+
+  .products .card p {
+    font-size: 14px;
+  }
+
+  .products button {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+  .subscribe input {
+    width: 90%;
+  }
+}
+
+/* Small Mobile (375px and below) */
+@media screen and (max-width: 375px) {
+
+  header h1 {
+    font-size: 22px;
+  }
+
+  .hero-image img {
+    width: 160px;
+    margin: 0 auto;
+  }
+
+  .pink-btn {
+    width: 90px;
+    font-size: 14px;
+  }
+
+  .categories .watch,
+  .categories .bag,
+  .categories .shoe {
+    font-size: 16px;
+    padding: 10px;
+    width: 100%;
+  }
+
+  .products .card img {
+    width: 140px;
+    max-width: 100%;
+  }
+
+  .products .card h2 {
+    font-size: 16px;
+  }
+
+  .products .card p {
+    font-size: 12px;
+  }
+
+  .products button {
+    padding: 8px 18px;
+    font-size: 12px;
+  }
+
+  .subscribe {
+    padding: 20px;
+    height: auto;
+  }
+
+  .subscribe input {
+    width: 100%;
+  }
+}
